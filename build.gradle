@@ -33,6 +33,13 @@ base {
     archivesName = "${archives_base_name}"
 }
 
+sourceSets {
+    main {
+        // Version-specific rendering bridge (1.21.11 bindTexture+sampler vs 1.21.10 bindSampler).
+        java.srcDir "src/compat/${targetMc}/java"
+    }
+}
+
 repositories {
     mavenCentral()
     maven { url = "https://maven.fabricmc.net/" }
