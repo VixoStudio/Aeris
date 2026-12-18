@@ -1,0 +1,27 @@
+# Gradle
+.gradle/
+build/
+release/
+run/
+out/
+logs/
+*.log
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+bin/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Local journals (never publish)
+Errors.md
+NewsObnovlenie.md

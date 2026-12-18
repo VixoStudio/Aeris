@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "package": "ru.vixo.aeris.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "CloudRendererMixin",
+    "GameRendererAccessor",
+    "WeatherWorldMixin",
+    "WeatherRenderingMixin",
+    "WeatherSoundMixin",
+    "WeatherSkyMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

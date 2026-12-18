@@ -1,0 +1,7 @@
+{
+  "rain_continuous": {
+    "sounds": [
+      { "name": "aeris:rain_continuous", "stream": true, "preload": true }
+    ]
+  }
+}

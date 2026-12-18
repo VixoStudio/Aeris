@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "aeris",
+  "version": "${version}",
+  "name": "Aeris",
+  "description": "Aeris — атмосфера, небо и погода для Minecraft 1.21.10–1.21.11: ливень, гроза, зима, рассвет, пыль, сакура, затмение, метеоры, кровавая луна, сияние, туманности, галактика, чёрная дыра, пепел и лето. Собственные шейдеры без Sodium и Iris. Меню на L.",
+  "license": "MIT",
+  "icon": "assets/aeris/icon.png",
+  "authors": [
+    "VixoStudio"
+  ],
+  "contact": {
+    "homepage": "https://github.com/VixoStudio/Aeris",
+    "sources": "https://github.com/VixoStudio/Aeris",
+    "issues": "https://discord.gg/ChRFmkpjKT"
+  },
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "ru.vixo.aeris.AerisMod"
+    ]
+  },
+  "mixins": [
+    "aeris.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.17.3",
+    "minecraft": "${mc_dependency}",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
