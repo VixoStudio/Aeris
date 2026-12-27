@@ -43,6 +43,18 @@ powershell -ExecutionPolicy Bypass -File .\build-all.ps1
 - **Install:** Fabric Loader for 1.21.10 or 1.21.11, drop the jar into `mods`, press **L** in game.
 - **License:** MIT. **Author:** VixoStudio.
 
+## Gallery
+
+24 in-game screenshots — 5 ClickGUI tabs (Weather, Cosmos, Settings, Shaders, Effects) and 19 sky/weather/cosmos previews. Full set in [`gallery/`](gallery).
+
+| | |
+|---|---|
+| ![Weather tab](gallery/01-weather-tab.png) | ![Cosmos tab](gallery/02-cosmos-tab.png) |
+| ![Shaders tab](gallery/04-shaders-tab.png) | ![Winter](gallery/06-winter.png) |
+| ![Gas giant](gallery/20-gas-giant.png) | ![Galaxy](gallery/23-galaxy.png) |
+
+More previews: [Solar](gallery/09-solar.png) · [Inferno](gallery/13-inferno.png) · [Synthwave](gallery/15-synthwave.png) · [Aurora](gallery/17-aurora.png) · [Nebula](gallery/18-nebula.png) · [Black hole](gallery/19-black-hole.png) · [Eclipse](gallery/21-eclipse.png) · [Blood Moon](gallery/22-blood-moon.png)
+
 ## Автор и лицензия / Author & License
 
 - **Автор / Author:** VixoStudio
