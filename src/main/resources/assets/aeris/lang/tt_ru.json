@@ -273,5 +273,7 @@
   "aeris.block.own_aurora": "бу режимның үз аурорасы бар",
   "aeris.block.no_atmo": "бу режим күгендә аурора өчен атмосфера юк",
   "aeris.block.own_nebula": "бу режимның үз тумышы бар",
-  "aeris.block.own_grid": "Synthwaveның үз челтәре бар"
+  "aeris.block.own_grid": "Synthwaveның үз челтәре бар",
+  "aeris.opt.night_light": "Night fill light",
+  "aeris.block.toggle_off": "this effect is off — enable it in the Shaders tab first"
 }

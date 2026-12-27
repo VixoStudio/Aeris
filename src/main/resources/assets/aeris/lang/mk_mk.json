@@ -273,5 +273,7 @@
   "aeris.block.own_aurora": "овој режим веќе има своја поларна светлина",
   "aeris.block.no_atmo": "небото на овој режим нема атмосфера за поларна светлина",
   "aeris.block.own_nebula": "овој режим веќе има своја маглина",
-  "aeris.block.own_grid": "Synthwave веќе има своја мрежа"
+  "aeris.block.own_grid": "Synthwave веќе има своја мрежа",
+  "aeris.opt.night_light": "Night fill light",
+  "aeris.block.toggle_off": "this effect is off — enable it in the Shaders tab first"
 }

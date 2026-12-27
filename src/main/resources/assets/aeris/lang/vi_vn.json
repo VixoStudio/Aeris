@@ -273,5 +273,7 @@
   "aeris.block.own_aurora": "chế độ này đã có cực quang riêng rồi",
   "aeris.block.no_atmo": "bầu trời của chế độ này không có bầu khí quyển để tạo ra cực quang",
   "aeris.block.own_nebula": "chế độ này đã có tinh vân riêng rồi",
-  "aeris.block.own_grid": "Synthwave đã có lưới riêng"
+  "aeris.block.own_grid": "Synthwave đã có lưới riêng",
+  "aeris.opt.night_light": "Night fill light",
+  "aeris.block.toggle_off": "this effect is off — enable it in the Shaders tab first"
 }

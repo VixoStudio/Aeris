@@ -273,5 +273,7 @@
   "aeris.block.own_aurora": "denne modusen har allerede sin egen nordlys",
   "aeris.block.no_atmo": "denne modusens himmel har ingen atmosfære for nordlys",
   "aeris.block.own_nebula": "denne modusen har allerede sin egen tåke",
-  "aeris.block.own_grid": "Synthwave har allerede sitt eget rutenett"
+  "aeris.block.own_grid": "Synthwave har allerede sitt eget rutenett",
+  "aeris.opt.night_light": "Night fill light",
+  "aeris.block.toggle_off": "this effect is off — enable it in the Shaders tab first"
 }

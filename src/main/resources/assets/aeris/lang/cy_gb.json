@@ -273,5 +273,7 @@
   "aeris.block.own_aurora": "mae gan y modd hwn ei aurora ei hun yn barod",
   "aeris.block.no_atmo": "nid oes gan awyr y modd hwn awyrgylch ar gyfer aurora",
   "aeris.block.own_nebula": "mae gan y modd hwn ei nebula ei hun yn barod",
-  "aeris.block.own_grid": "Mae gan Synthwave ei grid ei hun yn barod"
+  "aeris.block.own_grid": "Mae gan Synthwave ei grid ei hun yn barod",
+  "aeris.opt.night_light": "Night fill light",
+  "aeris.block.toggle_off": "this effect is off — enable it in the Shaders tab first"
 }

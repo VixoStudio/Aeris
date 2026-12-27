@@ -273,5 +273,7 @@
   "aeris.block.own_aurora": "šim režīmam jau ir sava polārblāzma",
   "aeris.block.no_atmo": "šī režīma debesīs nav atmosfēras polārblāzmai",
   "aeris.block.own_nebula": "šim režīmam jau ir savs miglājs",
-  "aeris.block.own_grid": "Synthwave jau ir savs režģis"
+  "aeris.block.own_grid": "Synthwave jau ir savs režģis",
+  "aeris.opt.night_light": "Night fill light",
+  "aeris.block.toggle_off": "this effect is off — enable it in the Shaders tab first"
 }

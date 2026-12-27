@@ -273,5 +273,7 @@
   "aeris.block.own_aurora": "דעם מאָדע האט שוין זיין אייגענע אַוראָראַ",
   "aeris.block.no_atmo": "דער הימל פון דעם מאָדע האט קיין אַטמאָספער פֿאַר אַ אַוראָראַ",
   "aeris.block.own_nebula": "דער מאָדע האט שוין זיין אייגענע נעבולאַ",
-  "aeris.block.own_grid": "Synthwave האט שוין זיין אייגענע גריד"
+  "aeris.block.own_grid": "Synthwave האט שוין זיין אייגענע גריד",
+  "aeris.opt.night_light": "Night fill light",
+  "aeris.block.toggle_off": "this effect is off — enable it in the Shaders tab first"
 }

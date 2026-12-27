@@ -273,5 +273,7 @@
   "aeris.block.own_aurora": "šis režimas jau turi savo aurorą",
   "aeris.block.no_atmo": "šio režimo danguje nėra atmosferos aurorai",
   "aeris.block.own_nebula": "šis režimas jau turi savo ūką",
-  "aeris.block.own_grid": "Synthwave jau turi savo tinklelį"
+  "aeris.block.own_grid": "Synthwave jau turi savo tinklelį",
+  "aeris.opt.night_light": "Night fill light",
+  "aeris.block.toggle_off": "this effect is off — enable it in the Shaders tab first"
 }

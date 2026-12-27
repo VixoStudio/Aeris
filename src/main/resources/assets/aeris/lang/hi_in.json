@@ -273,5 +273,7 @@
   "aeris.block.own_aurora": "इस विधा का पहले से ही अपना स्वयं का अरोरा है",
   "aeris.block.no_atmo": "इस विधा के आकाश में अरोरा के लिए कोई वातावरण नहीं है",
   "aeris.block.own_nebula": "इस मोड में पहले से ही अपना स्वयं का निहारिका है",
-  "aeris.block.own_grid": "सिंथवेव के पास पहले से ही अपना ग्रिड है"
+  "aeris.block.own_grid": "सिंथवेव के पास पहले से ही अपना ग्रिड है",
+  "aeris.opt.night_light": "Night fill light",
+  "aeris.block.toggle_off": "this effect is off — enable it in the Shaders tab first"
 }

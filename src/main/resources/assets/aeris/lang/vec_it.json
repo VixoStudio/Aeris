@@ -273,5 +273,7 @@
   "aeris.block.own_aurora": "sto modalità el ga xa ła so aurora",
   "aeris.block.no_atmo": "el cielo de sto modo no ga atmosfera pa un aurora",
   "aeris.block.own_nebula": "sto modo el ga xa ła so nebulosa",
-  "aeris.block.own_grid": "Synthwave el ga xa ła so grèła"
+  "aeris.block.own_grid": "Synthwave el ga xa ła so grèła",
+  "aeris.opt.night_light": "Night fill light",
+  "aeris.block.toggle_off": "this effect is off — enable it in the Shaders tab first"
 }

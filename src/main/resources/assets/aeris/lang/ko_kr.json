@@ -273,5 +273,7 @@
   "aeris.block.own_aurora": "이 모드에는 이미 자체 오로라가 있습니다.",
   "aeris.block.no_atmo": "이 모드의 하늘에는 오로라를 볼 수 있는 대기가 없습니다",
   "aeris.block.own_nebula": "이 모드에는 이미 자체 성운이 있습니다.",
-  "aeris.block.own_grid": "Synthwave에는 이미 자체 그리드가 있습니다."
+  "aeris.block.own_grid": "Synthwave에는 이미 자체 그리드가 있습니다.",
+  "aeris.opt.night_light": "Night fill light",
+  "aeris.block.toggle_off": "this effect is off — enable it in the Shaders tab first"
 }

@@ -273,5 +273,7 @@
   "aeris.block.own_aurora": "ĉi tiu reĝimo jam havas sian propran aŭroron",
   "aeris.block.no_atmo": "la ĉielo de ĉi tiu reĝimo ne havas atmosferon por aŭroro",
   "aeris.block.own_nebula": "tiu ĉi reĝimo jam havas sian propran nebulozon",
-  "aeris.block.own_grid": "Synthwave jam havas sian propran kradon"
+  "aeris.block.own_grid": "Synthwave jam havas sian propran kradon",
+  "aeris.opt.night_light": "Night fill light",
+  "aeris.block.toggle_off": "this effect is off — enable it in the Shaders tab first"
 }

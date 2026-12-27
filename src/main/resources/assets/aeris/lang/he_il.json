@@ -273,5 +273,7 @@
   "aeris.block.own_aurora": "למצב הזה יש כבר זוהר משלו",
   "aeris.block.no_atmo": "לשמי המצב הזה אין אווירה עבור זוהר",
   "aeris.block.own_nebula": "למצב הזה כבר יש ערפילית משלו",
-  "aeris.block.own_grid": "ל- Synthwave כבר יש רשת משלה"
+  "aeris.block.own_grid": "ל- Synthwave כבר יש רשת משלה",
+  "aeris.opt.night_light": "Night fill light",
+  "aeris.block.toggle_off": "this effect is off — enable it in the Shaders tab first"
 }

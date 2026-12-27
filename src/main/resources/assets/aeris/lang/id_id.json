@@ -273,5 +273,7 @@
   "aeris.block.own_aurora": "mode ini sudah memiliki aurora tersendiri",
   "aeris.block.no_atmo": "langit mode ini tidak memiliki atmosfer untuk aurora",
   "aeris.block.own_nebula": "mode ini sudah memiliki nebulanya sendiri",
-  "aeris.block.own_grid": "Synthwave sudah memiliki gridnya sendiri"
+  "aeris.block.own_grid": "Synthwave sudah memiliki gridnya sendiri",
+  "aeris.opt.night_light": "Night fill light",
+  "aeris.block.toggle_off": "this effect is off — enable it in the Shaders tab first"
 }

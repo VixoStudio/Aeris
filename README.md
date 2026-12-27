@@ -45,7 +45,7 @@ powershell -ExecutionPolicy Bypass -File .\build-all.ps1
 
 ## Gallery
 
-24 in-game screenshots — 5 ClickGUI tabs (Weather, Cosmos, Settings, Shaders, Effects) and 19 sky/weather/cosmos previews. Full set in [`gallery/`](gallery).
+24 in-game screenshots — 5 ClickGUI tabs (Weather, Cosmos, Settings, Shaders, Effects) and 19 sky/weather/cosmos previews. Full set in [`gallery/`](gallery). Featured image: **Winter** ([`gallery/06-winter.png`](gallery/06-winter.png)).
 
 | | |
 |---|---|

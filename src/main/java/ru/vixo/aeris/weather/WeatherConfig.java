@@ -176,6 +176,8 @@ public final class WeatherConfig {
     public int gradeSaturation = 50;
     public int gradeWarmth = 50;
     public int gradeContrast = 50;
+    /** Night terrain fill strength (0 = off). Only lifts dark pixels so lit rooms never blow out. */
+    public int nightLight = 40;
 
     // Separate add-on shaders (work on top of any atmosphere).
     public boolean shaderGrade = true;
@@ -416,6 +418,7 @@ public final class WeatherConfig {
         gradeSaturation = clamp(gradeSaturation);
         gradeWarmth = clamp(gradeWarmth);
         gradeContrast = clamp(gradeContrast);
+        nightLight = clamp(nightLight);
         wetStrength = clamp(wetStrength);
         starsStrength = clamp(starsStrength);
         auroraStrength = clamp(auroraStrength);

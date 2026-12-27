@@ -64,25 +64,30 @@ vec3 applyBloom(vec3 color, vec2 uv, float strength) {
         return color;
     }
     vec2 px = 1.0 / Screen.xy;
-    int taps = Performance.x < 0.5 ? 6 : (Performance.x < 1.5 ? 10 : 16);
-    float radius = mix(4.0, 13.0, Performance.x / 2.0);
+    // Smooth 5x5 Gaussian on a small radius: reads as a soft glow around broad highlights.
+    // Sparse wide ring taps (the old version) copied thin bright text/nametags as ghost images
+    // and blew out bright walls by sampling the center pixel for sky taps.
+    float radius = mix(2.0, 6.0, clamp(Performance.x / 2.0, 0.0, 1.0));
     vec3 sum = vec3(0.0);
-    for (int i = 0; i < 16; i++) {
-        if (i >= taps) {
-            break;
+    float weightSum = 0.0;
+    for (int iy = -2; iy <= 2; iy++) {
+        for (int ix = -2; ix <= 2; ix++) {
+            float fx = float(ix);
+            float fy = float(iy);
+            float w = exp(-(fx * fx + fy * fy) * 0.42);
+            vec2 u = clamp(uv + vec2(fx, fy) * (radius * 0.5) * px, vec2(0.001), vec2(0.999));
+            vec3 s = texture(SceneColor, u).rgb;
+            float peak = max(max(s.r, s.g), s.b);
+            float bright = smoothstep(0.80, 1.0, peak);
+            sum += s * (w * bright);
+            weightSum += w;
         }
-        float fi = float(i);
-        float ang = fi * 2.39996 + 0.6;
-        float rr = sqrt((fi + 0.5) / float(taps));
-        vec2 u = clamp(uv + vec2(cos(ang), sin(ang)) * rr * px * radius, vec2(0.002), vec2(0.998));
-        float tapDepth = texture(SceneDepth, u).r;
-        vec3 s = tapDepth >= 0.99999 ? color : texture(SceneColor, u).rgb;
-        sum += max(s - vec3(0.72), vec3(0.0));
     }
-    sum /= float(taps);
-    vec3 hot = max(color - vec3(0.80), vec3(0.0));
-    color += (sum * 1.8 + hot * 0.45) * strength * 0.55 * vec3(1.0, 0.95, 0.90);
-    return color;
+    sum /= max(weightSum, 0.0001);
+    vec3 base = clamp(color, vec3(0.0), vec3(1.0));
+    vec3 hot = max(base - vec3(0.88), vec3(0.0));
+    vec3 glow = clamp(sum * 0.55 + hot * 0.30, vec3(0.0), vec3(1.0)) * (strength * 0.34);
+    return 1.0 - (1.0 - base) * (1.0 - glow);
 }
 
 vec3 addonFogTint(float mode) {

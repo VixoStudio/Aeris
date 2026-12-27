@@ -273,5 +273,7 @@
   "aeris.block.own_aurora": "ennek a módnak már megvan a maga fényereje",
   "aeris.block.no_atmo": "ennek a módnak az égboltja nincs légköre egy aurora számára",
   "aeris.block.own_nebula": "ennek a módnak már megvan a maga ködje",
-  "aeris.block.own_grid": "A Synthwave-nek már van saját rácsa"
+  "aeris.block.own_grid": "A Synthwave-nek már van saját rácsa",
+  "aeris.opt.night_light": "Night fill light",
+  "aeris.block.toggle_off": "this effect is off — enable it in the Shaders tab first"
 }

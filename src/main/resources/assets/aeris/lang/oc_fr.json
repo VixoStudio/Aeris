@@ -273,5 +273,7 @@
   "aeris.block.own_aurora": "aqueste mòde a ja son auròra pròpria",
   "aeris.block.no_atmo": "lo cèl d'aqueste mòde a pas d'atmosfèra per una auròra",
   "aeris.block.own_nebula": "aqueste mòde a ja sa pròpria nebulosa",
-  "aeris.block.own_grid": "Synthwave a ja sa pròpria grasilha"
+  "aeris.block.own_grid": "Synthwave a ja sa pròpria grasilha",
+  "aeris.opt.night_light": "Night fill light",
+  "aeris.block.toggle_off": "this effect is off — enable it in the Shaders tab first"
 }

@@ -273,5 +273,7 @@
   "aeris.block.own_aurora": "ten tryb ma już swoją własną zorzę",
   "aeris.block.no_atmo": "niebo w tym trybie nie ma atmosfery jak na zorzę polarną",
   "aeris.block.own_nebula": "ten tryb ma już własną mgławicę",
-  "aeris.block.own_grid": "Synthwave ma już własną siatkę"
+  "aeris.block.own_grid": "Synthwave ma już własną siatkę",
+  "aeris.opt.night_light": "Night fill light",
+  "aeris.block.toggle_off": "this effect is off — enable it in the Shaders tab first"
 }

@@ -1,14 +1,17 @@
 // Night ambient fill for atmospheres whose sky does not follow the world clock: day skies
 // (Sunrise, Dust, Sakura, Summer, Frost, Solar), Inferno, Synthwave and every cosmic mode.
-// Vanilla night light is almost zero, so without this pass the ground stayed black under a
-// bright themed sky. The fill is tinted to the mode's palette and fades out during the day.
+// Vanilla night light is almost zero, so without this pass dark terrain stayed black under a
+// bright themed sky. The fill is now darkness-weighted and screen-blended: it only lifts dark
+// pixels and leaves already lit surfaces (white walls, torch-lit rooms, nametags) untouched,
+// so interiors are never blown out. Strength is configurable in the ClickGUI (ExtraFx.x).
 
 vec3 applyTerrainAmbient(vec3 color, bool sky) {
     if (sky) {
         return color;
     }
     float night = 1.0 - smoothstep(0.16, 0.80, Environment.x);
-    if (night <= 0.001) {
+    float amount = clamp(ExtraFx.x, 0.0, 1.0);
+    if (night <= 0.001 || amount <= 0.001) {
         return color;
     }
     vec3 fill;
@@ -67,9 +70,13 @@ vec3 applyTerrainAmbient(vec3 color, bool sky) {
     } else {
         return color;
     }
-    float lum = clamp(luma(color) * 2.6, 0.0, 1.0);
-    color *= 1.0 + 0.45 * night;
-    // Slight texture modulation keeps local contrast without letting night pixels stay black.
-    color += fill * strength * night * (0.72 + 0.30 * lum);
-    return color;
+    vec3 base = clamp(color, vec3(0.0), vec3(1.0));
+    float lum = luma(base);
+    // Only genuinely dark pixels get lifted. Anything above ~0.22 (torch-lit interiors, white
+    // walls, glowing blocks) keeps its original brightness, so rooms never wash out.
+    float darkness = 1.0 - smoothstep(0.015, 0.22, lum);
+    float lift = strength * amount * night * darkness * (0.55 + 0.45 * (1.0 - lum));
+    // Screen blend: bounded by 1.0, preserves texture detail instead of clipping to white.
+    vec3 glow = clamp(fill * lift, vec3(0.0), vec3(0.92));
+    return 1.0 - (1.0 - base) * (1.0 - glow);
 }

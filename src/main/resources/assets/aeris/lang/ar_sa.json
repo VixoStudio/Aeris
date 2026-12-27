@@ -273,5 +273,7 @@
   "aeris.block.own_aurora": "هذا الوضع لديه بالفعل الشفق الخاص به",
   "aeris.block.no_atmo": "لا تحتوي سماء هذا الوضع على غلاف جوي مناسب للشفق القطبي",
   "aeris.block.own_nebula": "هذا الوضع لديه بالفعل سديم خاص به",
-  "aeris.block.own_grid": "لدى Synthwave بالفعل شبكتها الخاصة"
+  "aeris.block.own_grid": "لدى Synthwave بالفعل شبكتها الخاصة",
+  "aeris.opt.night_light": "Night fill light",
+  "aeris.block.toggle_off": "this effect is off — enable it in the Shaders tab first"
 }

@@ -273,5 +273,7 @@
   "aeris.block.own_aurora": "இந்த பயன்முறையில் ஏற்கனவே அதன் சொந்த அரோரா உள்ளது",
   "aeris.block.no_atmo": "இந்த பயன்முறையின் வானத்தில் அரோராவிற்கு வளிமண்டலம் இல்லை",
   "aeris.block.own_nebula": "இந்த பயன்முறையில் ஏற்கனவே அதன் சொந்த நெபுலா உள்ளது",
-  "aeris.block.own_grid": "சின்த்வேவ் ஏற்கனவே அதன் சொந்த கட்டத்தைக் கொண்டுள்ளது"
+  "aeris.block.own_grid": "சின்த்வேவ் ஏற்கனவே அதன் சொந்த கட்டத்தைக் கொண்டுள்ளது",
+  "aeris.opt.night_light": "Night fill light",
+  "aeris.block.toggle_off": "this effect is off — enable it in the Shaders tab first"
 }

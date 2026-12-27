@@ -273,5 +273,7 @@
   "aeris.block.own_aurora": "din il-modalità diġà għandha l-aurora tagħha stess",
   "aeris.block.no_atmo": "is-sema ta' din il-modalità m'għandha l-ebda atmosfera għal aurora",
   "aeris.block.own_nebula": "din il-modalità diġà għandha n-nebula tagħha stess",
-  "aeris.block.own_grid": "Synthwave diġà għandu l-grid tiegħu stess"
+  "aeris.block.own_grid": "Synthwave diġà għandu l-grid tiegħu stess",
+  "aeris.opt.night_light": "Night fill light",
+  "aeris.block.toggle_off": "this effect is off — enable it in the Shaders tab first"
 }

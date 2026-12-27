@@ -273,5 +273,7 @@
   "aeris.block.own_aurora": "Dieser Modus verfügt bereits über eine eigene Aurora",
   "aeris.block.no_atmo": "Der Himmel in diesem Modus hat keine Atmosphäre für ein Polarlicht",
   "aeris.block.own_nebula": "Dieser Modus verfügt bereits über einen eigenen Nebel",
-  "aeris.block.own_grid": "Synthwave verfügt bereits über ein eigenes Raster"
+  "aeris.block.own_grid": "Synthwave verfügt bereits über ein eigenes Raster",
+  "aeris.opt.night_light": "Night fill light",
+  "aeris.block.toggle_off": "this effect is off — enable it in the Shaders tab first"
 }

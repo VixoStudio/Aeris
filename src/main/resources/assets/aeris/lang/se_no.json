@@ -273,5 +273,7 @@
   "aeris.block.own_aurora": "dán modeallas lea juo iežas aurora",
   "aeris.block.no_atmo": "dán modealla almmis ii leat atmosfeara aurora várás",
   "aeris.block.own_nebula": "dán modeallas lea juo iežas nebula",
-  "aeris.block.own_grid": "Synthwave:s lea juo iežas ruovdegeaidnu"
+  "aeris.block.own_grid": "Synthwave:s lea juo iežas ruovdegeaidnu",
+  "aeris.opt.night_light": "Night fill light",
+  "aeris.block.toggle_off": "this effect is off — enable it in the Shaders tab first"
 }

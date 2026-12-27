@@ -79,10 +79,10 @@ public final class WeatherRenderer implements AutoCloseable {
         }
         // Standalone add-on shaders also work on top of vanilla "off" weather.
         return ModeRules.active(c, "shader_bloom") || ModeRules.active(c, "shader_vignette")
-                || ModeRules.active(c, "shader_grade") || ModeRules.active(c, "shader_wet")
-                || ModeRules.active(c, "shader_stars") || ModeRules.active(c, "shader_aurora")
-                || ModeRules.active(c, "shader_nebula") || ModeRules.active(c, "shader_grid")
-                || ModeRules.active(c, "shader_fireflies")
+                || ModeRules.active(c, "shader_grade") || ModeRules.active(c, "shader_god_rays")
+                || ModeRules.active(c, "shader_wet") || ModeRules.active(c, "shader_stars")
+                || ModeRules.active(c, "shader_aurora") || ModeRules.active(c, "shader_nebula")
+                || ModeRules.active(c, "shader_grid") || ModeRules.active(c, "shader_fireflies")
                 || (ModeRules.active(c, "shader_fog") && c.fogDensity > 0)
                 || (ModeRules.active(c, "shader_lens_drops") && c.screenDrops > 0);
     }
@@ -292,8 +292,8 @@ public final class WeatherRenderer implements AutoCloseable {
         // GlobalFlags: bloom, vignette, warmth, contrast
         data.putFloat(bloom).putFloat(vignette)
                 .putFloat(c.gradeWarmth / 100.0f).putFloat(c.gradeContrast / 100.0f);
-        // ExtraFx
-        data.putFloat(0.0f).putFloat(0.0f).putFloat(0.0f).putFloat(0.0f);
+        // ExtraFx: night terrain fill strength (0..1), reserved, reserved, reserved
+        data.putFloat(c.nightLight / 100.0f).putFloat(0.0f).putFloat(0.0f).putFloat(0.0f);
         // SynthA: sun size, stripes, glow, stars
         data.putFloat(c.synthSunSize / 100.0f).putFloat(c.synthStripes / 100.0f)
                 .putFloat(c.synthGlow / 100.0f).putFloat(c.synthStars / 100.0f);

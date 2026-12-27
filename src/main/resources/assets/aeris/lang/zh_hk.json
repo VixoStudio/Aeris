@@ -273,5 +273,7 @@
   "aeris.block.own_aurora": "這個模式已經有自己的極光了",
   "aeris.block.no_atmo": "此模式的天空沒有極光的大氣層",
   "aeris.block.own_nebula": "該模式已經擁有自己的星雲",
-  "aeris.block.own_grid": "Synthwave 已經擁有自己的網格"
+  "aeris.block.own_grid": "Synthwave 已經擁有自己的網格",
+  "aeris.opt.night_light": "Night fill light",
+  "aeris.block.toggle_off": "this effect is off — enable it in the Shaders tab first"
 }

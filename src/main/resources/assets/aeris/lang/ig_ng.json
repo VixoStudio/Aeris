@@ -273,5 +273,7 @@
   "aeris.block.own_aurora": "ọnọdụ a enweelarị aurora nke ya",
   "aeris.block.no_atmo": "Igwe igwe nke ọnọdụ a enweghị ikuku maka aurora",
   "aeris.block.own_nebula": "a mode enweela nebula nke ya",
-  "aeris.block.own_grid": "Synthwave enweelarị grid nke ya"
+  "aeris.block.own_grid": "Synthwave enweelarị grid nke ya",
+  "aeris.opt.night_light": "Night fill light",
+  "aeris.block.toggle_off": "this effect is off — enable it in the Shaders tab first"
 }

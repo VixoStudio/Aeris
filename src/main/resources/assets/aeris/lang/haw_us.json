@@ -273,5 +273,7 @@
   "aeris.block.own_aurora": "Ua loaʻa i kēia ʻano kāna aurora ponoʻī",
   "aeris.block.no_atmo": "ʻAʻohe lewa o ka lani o kēia ʻano no ka aurora",
   "aeris.block.own_nebula": "Ua loaʻa i kēia ʻano kāna nebula ponoʻī",
-  "aeris.block.own_grid": "Loaʻa i ka Synthwave kona mākia ponoʻī"
+  "aeris.block.own_grid": "Loaʻa i ka Synthwave kona mākia ponoʻī",
+  "aeris.opt.night_light": "Night fill light",
+  "aeris.block.toggle_off": "this effect is off — enable it in the Shaders tab first"
 }

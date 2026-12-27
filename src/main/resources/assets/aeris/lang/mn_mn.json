@@ -273,5 +273,7 @@
   "aeris.block.own_aurora": "Энэ горим аль хэдийн өөрийн гэсэн авроратай болсон",
   "aeris.block.no_atmo": "Энэ горимын тэнгэрт аврорагийн уур амьсгал байдаггүй",
   "aeris.block.own_nebula": "Энэ горим аль хэдийн өөрийн мананцартай болсон",
-  "aeris.block.own_grid": "Synthwave аль хэдийн өөрийн сүлжээтэй болсон"
+  "aeris.block.own_grid": "Synthwave аль хэдийн өөрийн сүлжээтэй болсон",
+  "aeris.opt.night_light": "Night fill light",
+  "aeris.block.toggle_off": "this effect is off — enable it in the Shaders tab first"
 }

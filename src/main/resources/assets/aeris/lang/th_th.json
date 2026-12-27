@@ -273,5 +273,7 @@
   "aeris.block.own_aurora": "โหมดนี้มีแสงออโรร่าของตัวเองอยู่แล้ว",
   "aeris.block.no_atmo": "ท้องฟ้าในโหมดนี้ไม่มีบรรยากาศสำหรับแสงออโรร่า",
   "aeris.block.own_nebula": "โหมดนี้มีเนบิวลาของตัวเองอยู่แล้ว",
-  "aeris.block.own_grid": "Synthwave มีกริดของตัวเองอยู่แล้ว"
+  "aeris.block.own_grid": "Synthwave มีกริดของตัวเองอยู่แล้ว",
+  "aeris.opt.night_light": "Night fill light",
+  "aeris.block.toggle_off": "this effect is off — enable it in the Shaders tab first"
 }

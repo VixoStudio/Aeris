@@ -273,5 +273,7 @@
   "aeris.block.own_aurora": "deze modus heeft al zijn eigen aurora",
   "aeris.block.no_atmo": "De hemel in deze modus heeft geen atmosfeer voor een aurora",
   "aeris.block.own_nebula": "deze modus heeft al zijn eigen nevel",
-  "aeris.block.own_grid": "Synthwave heeft al een eigen grid"
+  "aeris.block.own_grid": "Synthwave heeft al een eigen grid",
+  "aeris.opt.night_light": "Night fill light",
+  "aeris.block.toggle_off": "this effect is off — enable it in the Shaders tab first"
 }

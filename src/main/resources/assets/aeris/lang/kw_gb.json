@@ -273,5 +273,7 @@
   "aeris.block.own_aurora": "ar mod-mañ en deus e aurora dezhañ dija",
   "aeris.block.no_atmo": "n'eus aergelc'h ebet en oabl ar mod-mañ evit un aurora",
   "aeris.block.own_nebula": "ar mod-mañ en deus dija e nevlenn dezhañ e-unan",
-  "aeris.block.own_grid": "Synthwave en deus e rouedad dezhañ dija"
+  "aeris.block.own_grid": "Synthwave en deus e rouedad dezhañ dija",
+  "aeris.opt.night_light": "Night fill light",
+  "aeris.block.toggle_off": "this effect is off — enable it in the Shaders tab first"
 }

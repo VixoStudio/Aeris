@@ -273,5 +273,7 @@
   "aeris.block.own_aurora": "detta läge har redan sin egen norrsken",
   "aeris.block.no_atmo": "detta läges himmel har ingen atmosfär för ett norrsken",
   "aeris.block.own_nebula": "detta läge har redan sin egen nebulosa",
-  "aeris.block.own_grid": "Synthwave har redan ett eget rutnät"
+  "aeris.block.own_grid": "Synthwave har redan ett eget rutnät",
+  "aeris.opt.night_light": "Night fill light",
+  "aeris.block.toggle_off": "this effect is off — enable it in the Shaders tab first"
 }

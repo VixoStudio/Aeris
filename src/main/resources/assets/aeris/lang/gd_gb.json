@@ -273,5 +273,7 @@
   "aeris.block.own_aurora": "tha a aurora fhèin aig a’ mhodh seo mu thràth",
   "aeris.block.no_atmo": "chan eil faireachdainn aig speur a’ mhodh seo airson aurora",
   "aeris.block.own_nebula": "tha a nebula fhèin aig a’ mhodh seo mu thràth",
-  "aeris.block.own_grid": "Tha a ghriod fhèin aig Synthwave mu thràth"
+  "aeris.block.own_grid": "Tha a ghriod fhèin aig Synthwave mu thràth",
+  "aeris.opt.night_light": "Night fill light",
+  "aeris.block.toggle_off": "this effect is off — enable it in the Shaders tab first"
 }

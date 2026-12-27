@@ -273,5 +273,7 @@
   "aeris.block.own_aurora": "այս ռեժիմն արդեն ունի իր սեփական բևեռափայլը",
   "aeris.block.no_atmo": "Այս ռեժիմի երկինքը բևեռափայլի մթնոլորտ չունի",
   "aeris.block.own_nebula": "այս ռեժիմն արդեն ունի իր միգամածությունը",
-  "aeris.block.own_grid": "Synthwave-ն արդեն ունի իր սեփական ցանցը"
+  "aeris.block.own_grid": "Synthwave-ն արդեն ունի իր սեփական ցանցը",
+  "aeris.opt.night_light": "Night fill light",
+  "aeris.block.toggle_off": "this effect is off — enable it in the Shaders tab first"
 }

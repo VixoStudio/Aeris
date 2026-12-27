@@ -273,5 +273,7 @@
   "aeris.block.own_aurora": "bu rejimin artıq öz aurorası var",
   "aeris.block.no_atmo": "bu rejimin səmasında aurora üçün atmosfer yoxdur",
   "aeris.block.own_nebula": "bu rejimin artıq öz dumanlığı var",
-  "aeris.block.own_grid": "Synthwave artıq öz şəbəkəsinə malikdir"
+  "aeris.block.own_grid": "Synthwave artıq öz şəbəkəsinə malikdir",
+  "aeris.opt.night_light": "Night fill light",
+  "aeris.block.toggle_off": "this effect is off — enable it in the Shaders tab first"
 }

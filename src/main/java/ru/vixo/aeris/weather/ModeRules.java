@@ -15,6 +15,36 @@ public final class ModeRules {
         return reasonKey(mode, key) != null;
     }
 
+    /** Config-aware lock: also locks sliders whose add-on shader is currently switched off. */
+    public static boolean blocked(WeatherConfig c, String key) {
+        return reasonKey(c, key) != null;
+    }
+
+    /** Translation key explaining why the row is locked in the current config, or null when usable. */
+    public static String reasonKey(WeatherConfig c, String key) {
+        if (c == null) {
+            return null;
+        }
+        String modeReason = reasonKey(c.mode, key);
+        if (modeReason != null) {
+            return modeReason;
+        }
+        return switch (key == null ? "" : key) {
+            case "bloom_strength" -> c.bloom ? null : "aeris.block.toggle_off";
+            case "vignette_strength" -> c.vignette ? null : "aeris.block.toggle_off";
+            case "fog_density" -> c.shaderFog ? null : "aeris.block.toggle_off";
+            case "god_rays" -> c.shaderGodRays ? null : "aeris.block.toggle_off";
+            case "screen_drops" -> c.shaderLensDrops ? null : "aeris.block.toggle_off";
+            case "wet_strength" -> c.shaderWet ? null : "aeris.block.toggle_off";
+            case "stars_strength" -> c.shaderStars ? null : "aeris.block.toggle_off";
+            case "aurora_strength" -> c.shaderAurora ? null : "aeris.block.toggle_off";
+            case "nebula_strength" -> c.shaderNebula ? null : "aeris.block.toggle_off";
+            case "grid_strength" -> c.shaderGrid ? null : "aeris.block.toggle_off";
+            case "grade_saturation", "grade_warmth", "grade_contrast" -> c.shaderGrade ? null : "aeris.block.toggle_off";
+            default -> null;
+        };
+    }
+
     /** Translation key explaining why the row is locked, or null when the row is available. */
     public static String reasonKey(WeatherConfig.Mode mode, String key) {
         if (mode == null || key == null) {
@@ -59,7 +89,8 @@ public final class ModeRules {
 
     private static boolean noSunRays(WeatherConfig.Mode mode) {
         return switch (mode) {
-            case OFF, ECLIPSE, METEOR, BLOOD_MOON, AURORA, NEBULA, GALAXY, BLACK_HOLE, SYNTHWAVE, VOID -> true;
+            // Dust's golden-hour sky has no separate sun shafts: its ray sliders did nothing.
+            case OFF, DUST, ECLIPSE, METEOR, BLOOD_MOON, AURORA, NEBULA, GALAXY, BLACK_HOLE, SYNTHWAVE, VOID -> true;
             default -> false;
         };
     }

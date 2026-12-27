@@ -273,5 +273,7 @@
   "aeris.block.own_aurora": "αυτή η λειτουργία έχει ήδη το δικό της σέλας",
   "aeris.block.no_atmo": "Ο ουρανός αυτού του τρόπου δεν έχει ατμόσφαιρα για σέλας",
   "aeris.block.own_nebula": "αυτή η λειτουργία έχει ήδη το δικό της νεφέλωμα",
-  "aeris.block.own_grid": "Το Synthwave έχει ήδη το δικό του πλέγμα"
+  "aeris.block.own_grid": "Το Synthwave έχει ήδη το δικό του πλέγμα",
+  "aeris.opt.night_light": "Night fill light",
+  "aeris.block.toggle_off": "this effect is off — enable it in the Shaders tab first"
 }

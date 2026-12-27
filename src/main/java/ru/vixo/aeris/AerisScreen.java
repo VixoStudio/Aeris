@@ -558,9 +558,12 @@ public final class AerisScreen extends Screen {
         if (index < 0 || index >= this.rows.size()) {
             return null;
         }
-        String reason = ModeRules.reasonKey(cfg.mode, this.rows.get(index).key);
+        String reason = ModeRules.reasonKey(cfg, this.rows.get(index).key);
         if (reason == null) {
             return null;
+        }
+        if ("aeris.block.toggle_off".equals(reason)) {
+            return tr(reason, blockedReason(reason));
         }
         return tr("aeris.ui.blocked_in", "Заблокировано в этом режиме") + ": " + tr(reason, blockedReason(reason));
     }
@@ -582,6 +585,7 @@ public final class AerisScreen extends Screen {
             case "aeris.block.no_atmo" -> "в небе этого режима сиянию негде быть";
             case "aeris.block.own_nebula" -> "у этого режима уже есть своя туманность";
             case "aeris.block.own_grid" -> "у Синтвейва уже есть своя сетка";
+            case "aeris.block.toggle_off" -> "эффект выключен — включите его во вкладке «Шейдеры»";
             default -> key;
         };
     }
@@ -613,7 +617,7 @@ public final class AerisScreen extends Screen {
             float x = cardX(row.index);
             float y = cardY(row.index);
             boolean hovered = this.hoverId == HIT_ROW_BASE + row.index;
-            boolean locked = ModeRules.blocked(cfg.mode, row.key);
+            boolean locked = ModeRules.blocked(cfg, row.key);
             boolean hot = hovered || this.dragging == row;
             if (row.toggle) {
                 boolean on = !locked && row.getter.get() > 0.5;
@@ -940,6 +944,8 @@ public final class AerisScreen extends Screen {
                 out.add(slider("planet_atmo", "Атмосфера", () -> cfg.planetAtmo, v -> cfg.planetAtmo = v));
             }
         }
+        // Global night fill light: dims/lifts only dark terrain at night; 0 = off.
+        out.add(slider("night_light", "Ночная подсветка", () -> cfg.nightLight, v -> cfg.nightLight = v));
         return out;
     }
 
@@ -1040,7 +1046,7 @@ public final class AerisScreen extends Screen {
                 int index = id - HIT_ROW_BASE;
                 if (index >= 0 && index < this.rows.size()) {
                     Row row = this.rows.get(index);
-                    if (ModeRules.blocked(cfg.mode, row.key)) {
+                    if (ModeRules.blocked(cfg, row.key)) {
                         // Locked in this mode: consume the click, keep the stored value for other modes.
                         this.dirty = true;
                         return true;

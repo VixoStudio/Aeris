@@ -273,5 +273,7 @@
   "aeris.block.own_aurora": "овај режим већ има своју аурору",
   "aeris.block.no_atmo": "небо овог режима нема атмосферу за аурору",
   "aeris.block.own_nebula": "овај мод већ има своју маглину",
-  "aeris.block.own_grid": "Синтхваве већ има своју мрежу"
+  "aeris.block.own_grid": "Синтхваве већ има своју мрежу",
+  "aeris.opt.night_light": "Night fill light",
+  "aeris.block.toggle_off": "this effect is off — enable it in the Shaders tab first"
 }

@@ -273,5 +273,7 @@
   "aeris.block.own_aurora": "ໂໝດນີ້ມີແສງເງິນແສງທອງເປັນຂອງຕົນເອງແລ້ວ",
   "aeris.block.no_atmo": "ທ້ອງຟ້າຂອງໂໝດນີ້ບໍ່ມີບັນຍາກາດສຳລັບແສງເງິນແສງທອງ",
   "aeris.block.own_nebula": "ຮູບແບບນີ້ມີ nebula ຂອງຕົນເອງແລ້ວ",
-  "aeris.block.own_grid": "Synthwave ມີຕາຂ່າຍໄຟຟ້າຂອງຕົນເອງແລ້ວ"
+  "aeris.block.own_grid": "Synthwave ມີຕາຂ່າຍໄຟຟ້າຂອງຕົນເອງແລ້ວ",
+  "aeris.opt.night_light": "Night fill light",
+  "aeris.block.toggle_off": "this effect is off — enable it in the Shaders tab first"
 }

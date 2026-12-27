@@ -273,5 +273,7 @@
   "aeris.block.own_aurora": "kjo mënyrë tashmë ka aurorën e vet",
   "aeris.block.no_atmo": "qielli i kësaj mode nuk ka atmosferë për një aurorë",
   "aeris.block.own_nebula": "kjo mënyrë tashmë ka mjegullnajën e vet",
-  "aeris.block.own_grid": "Synthwave tashmë ka rrjetin e vet"
+  "aeris.block.own_grid": "Synthwave tashmë ka rrjetin e vet",
+  "aeris.opt.night_light": "Night fill light",
+  "aeris.block.toggle_off": "this effect is off — enable it in the Shaders tab first"
 }

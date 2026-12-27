@@ -71,6 +71,7 @@ layout(std140) uniform AerisFrame {
     vec4 GlobalFx2;
     // bloom enabled, vignette enabled, warmth, contrast
     vec4 GlobalFlags;
+    // x = night terrain fill strength (0..1), yzw reserved
     vec4 ExtraFx;
     // synthwave: sun size, stripes, glow, stars
     vec4 SynthA;

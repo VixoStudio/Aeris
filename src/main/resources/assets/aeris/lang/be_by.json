@@ -273,5 +273,7 @@
   "aeris.block.own_aurora": "гэты рэжым ужо мае сваю аўрору",
   "aeris.block.no_atmo": "Неба гэтага рэжыму не мае атмасферы для палярнага ззяння",
   "aeris.block.own_nebula": "гэты рэжым ужо мае сваю туманнасць",
-  "aeris.block.own_grid": "У Synthwave ужо ёсць свая сетка"
+  "aeris.block.own_grid": "У Synthwave ужо ёсць свая сетка",
+  "aeris.opt.night_light": "Night fill light",
+  "aeris.block.toggle_off": "this effect is off — enable it in the Shaders tab first"
 }

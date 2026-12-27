@@ -273,5 +273,7 @@
   "aeris.block.own_aurora": "ovaj mod već ima svoju auroru",
   "aeris.block.no_atmo": "nebo ovog moda nema atmosferu za auroru",
   "aeris.block.own_nebula": "ovaj mod već ima svoju maglinu",
-  "aeris.block.own_grid": "Synthwave već ima svoju mrežu"
+  "aeris.block.own_grid": "Synthwave već ima svoju mrežu",
+  "aeris.opt.night_light": "Night fill light",
+  "aeris.block.toggle_off": "this effect is off — enable it in the Shaders tab first"
 }

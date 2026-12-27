@@ -273,5 +273,7 @@
   "aeris.block.own_aurora": "ამ რეჟიმს უკვე აქვს საკუთარი ავრორა",
   "aeris.block.no_atmo": "ამ რეჟიმის ცას არ აქვს ატმოსფერო ავრორასთვის",
   "aeris.block.own_nebula": "ამ რეჟიმს უკვე აქვს საკუთარი ნისლეული",
-  "aeris.block.own_grid": "Synthwave-ს უკვე აქვს საკუთარი ბადე"
+  "aeris.block.own_grid": "Synthwave-ს უკვე აქვს საკუთარი ბადე",
+  "aeris.opt.night_light": "Night fill light",
+  "aeris.block.toggle_off": "this effect is off — enable it in the Shaders tab first"
 }

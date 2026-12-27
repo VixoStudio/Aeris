@@ -273,5 +273,7 @@
   "aeris.block.own_aurora": "tällä tilalla on jo oma revontulia",
   "aeris.block.no_atmo": "Tämän tilan taivaalla ei ole ilmapiiriä revontulia varten",
   "aeris.block.own_nebula": "tällä moodilla on jo oma sumu",
-  "aeris.block.own_grid": "Synthwavella on jo oma verkko"
+  "aeris.block.own_grid": "Synthwavella on jo oma verkko",
+  "aeris.opt.night_light": "Night fill light",
+  "aeris.block.toggle_off": "this effect is off — enable it in the Shaders tab first"
 }

@@ -273,5 +273,7 @@
   "aeris.block.own_aurora": "this mode already has its own aurora",
   "aeris.block.no_atmo": "this mode's sky has no atmosphere for an aurora",
   "aeris.block.own_nebula": "this mode already has its own nebula",
-  "aeris.block.own_grid": "Synthwave already has its own grid"
+  "aeris.block.own_grid": "Synthwave already has its own grid",
+  "aeris.opt.night_light": "Night fill light",
+  "aeris.block.toggle_off": "this effect is off — enable it in the Shaders tab first"
 }

@@ -273,5 +273,7 @@
   "aeris.block.own_aurora": "cheste modalitât e à za la sô aurore",
   "aeris.block.no_atmo": "il cîl di cheste modalitât nol à atmosfere par une aurore",
   "aeris.block.own_nebula": "cheste modalitât e à za la sô nebulose",
-  "aeris.block.own_grid": "Synthwave al à za la sô rêt"
+  "aeris.block.own_grid": "Synthwave al à za la sô rêt",
+  "aeris.opt.night_light": "Night fill light",
+  "aeris.block.toggle_off": "this effect is off — enable it in the Shaders tab first"
 }

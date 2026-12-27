@@ -273,5 +273,7 @@
   "aeris.block.own_aurora": "Hoc modus iam habet proprium aurorae",
   "aeris.block.no_atmo": "Hoc modus in caelo non habet atmosphaeram in aurora",
   "aeris.block.own_nebula": "hoc modus iam habet suam nebula",
-  "aeris.block.own_grid": "Synthwave iam suum malesuada euismod"
+  "aeris.block.own_grid": "Synthwave iam suum malesuada euismod",
+  "aeris.opt.night_light": "Night fill light",
+  "aeris.block.toggle_off": "this effect is off — enable it in the Shaders tab first"
 }
